@@ -15,6 +15,7 @@ window.addEventListener('scroll', () => {
 
 navToggle.addEventListener('click', () => {
   navLinks.classList.toggle('open');
+  document.body.classList.toggle('menu-open');
   navToggle.textContent = navLinks.classList.contains('open') ? '✕' : '☰';
 });
 
@@ -22,6 +23,7 @@ navToggle.addEventListener('click', () => {
 navLinks.querySelectorAll('a').forEach(link => {
   link.addEventListener('click', () => {
     navLinks.classList.remove('open');
+    document.body.classList.remove('menu-open');
     navToggle.textContent = '☰';
   });
 });
